@@ -32,15 +32,13 @@ Each image produces an entry in `output.txt`:
 
 ## Usage
 
-Requires MATLAB with the Image Processing Toolbox.
+Requires MATLAB with the Image Processing Toolbox. The 17 course images are in `data/`.
 
 ```matlab
 cd matlab
-results = plateCharLocalization('path/to/images', 'output.txt');        % write boxes
-plateCharLocalization('path/to/images', 'output.txt', true);           % also show detections
+results = plateCharLocalization();                          % data/*.jpg -> output.txt
+plateCharLocalization('../data', 'output.txt', true);       % also show each detection
 ```
-
-The course images are not included. The ROI polygon and the area thresholds at the top of `plateCharLocalization.m` were tuned for that camera and need re-tuning for other footage.
 
 ## Project Structure
 
@@ -48,4 +46,5 @@ The course images are not included. The ROI polygon and the area thresholds at t
 matlab/plateCharLocalization.m   full pipeline, writes output.txt
 matlab/removeLargeArea.m         keeps only components up to a given area
 docs/figures/pipeline.png        intermediate results from the project presentation
+data/                            the 17 course images (1280×720)
 ```
