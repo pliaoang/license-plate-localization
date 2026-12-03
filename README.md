@@ -6,8 +6,6 @@ A MATLAB pipeline that finds the individual characters of a license plate in fra
 
 ![Pipeline](docs/figures/pipeline.png)
 
-*Plate numbers are pixelated in this figure.*
-
 ## Overview
 
 The input is a set of 1280×720 photos of cars stopping at a parking-lot entrance, all taken by the same camera. For every image the program must report how many characters it found and the `x y w h` box of each one. Because the camera is fixed, the plate always appears in roughly the same area, so the task becomes: isolate that area, turn the dark characters into clean blobs, and reject everything that is not character-sized.
@@ -42,7 +40,7 @@ results = plateCharLocalization('path/to/images', 'output.txt');        % write 
 plateCharLocalization('path/to/images', 'output.txt', true);           % also show detections
 ```
 
-The course images are not included (they show real license plates). The ROI polygon and the area thresholds at the top of `plateCharLocalization.m` were tuned for that camera and need re-tuning for other footage.
+The course images are not included. The ROI polygon and the area thresholds at the top of `plateCharLocalization.m` were tuned for that camera and need re-tuning for other footage.
 
 ## Project Structure
 
