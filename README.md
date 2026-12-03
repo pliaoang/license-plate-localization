@@ -1,6 +1,6 @@
 # License Plate Character Localization with Classical Image Processing
 
-> **Course:** Introduction to Image Processing (U3172), National Taipei University, Fall 2022  |  Team of 3
+> **Course:** Introduction to Image Processing (U3172), National Taipei University, Fall 2022  |  Team of 3 (my part: baseline algorithm)
 
 A MATLAB pipeline that finds the individual characters of a license plate in frames from a fixed entrance camera and outputs one bounding box per character — using only classical operations (histogram equalization, local thresholding, connected components), no learning. The project received a score of 93.6.
 
