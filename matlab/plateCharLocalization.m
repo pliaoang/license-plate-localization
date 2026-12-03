@@ -76,3 +76,13 @@ for k = 1:numel(files)
     end
 end
 end
+
+function bw2 = removeLargeArea(bw, maxArea, conn)
+%REMOVELARGEAREA Keep only connected components with at most MAXAREA pixels
+%   (the complement of BWAREAOPEN). Default connectivity is 8.
+if nargin < 3
+    conn = 8;
+end
+bw = logical(bw);
+bw2 = bw & ~bwareaopen(bw, maxArea + 1, conn);
+end

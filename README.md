@@ -43,8 +43,7 @@ plateCharLocalization('../data', 'output.txt', true);       % also show each det
 ## Project Structure
 
 ```
-matlab/plateCharLocalization.m   full pipeline, writes output.txt
-matlab/removeLargeArea.m         keeps only components up to a given area
+matlab/plateCharLocalization.m   full pipeline (incl. removeLargeArea helper), writes output.txt
 docs/figures/pipeline.png        intermediate results from the project presentation
 data/                            the 17 course images (1280×720)
 ```
